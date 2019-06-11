@@ -1,5 +1,10 @@
 # Group Agreement
 
+### Team Goals for project:
+* Get more hands-on with MongoDB, JWT, oAuth, and new technologies.
+* More exposure to React/front-end. 
+* Incorporate Materials UI and make a good product.
+
 ### Communication Plan:
 - Slack Group
     - Check in once a day before 5:30pm; discuss if we decide to meet somewhere else or if we can't make it
