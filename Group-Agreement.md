@@ -17,6 +17,7 @@
 - Discussion is allowed for 20 mins, but if no resolution there will be a majority-rules vote.
 
 ### Other agreements:
+- Set goals in beginning of each day; mini-code reviews.
 - Work/life balance > everything
 - If super stuck on something, VOICE it! Don't spend more than 2 hours trying to figure something out.
 - Will divvy up work based on what we feel comfortable with, while still challenging each of us in some way.
